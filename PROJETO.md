@@ -94,3 +94,19 @@ Categorias atuais: **Junta Motor** (`junta-motor`) e **Relógio Masculino** (`re
 - [ ] Trocar `IMG_BASE` para o link do R2.
 - [ ] Pagamento.
 - [ ] IA de recomendação dentro do site.
+
+## 8. Ligação com o Bling (publicada em 02/12/2026)
+- Cada pedido finalizado no site chama `api/pedido.js`, que depois de conferir preço e frete no servidor cria o
+  pedido no Bling (`api/_lib/bling.js`): canal **Loja Alex Imports MT** (idLoja 203576964), app privado
+  "Site Alex Imports MT" (id 416990). O contato é achado pelo CPF (inclusive excluído, que é reativado) ou criado. O número do site (AI-XXXXXX) vai em `numeroLoja`.
+- Se o Bling falhar, o cliente continua recebendo o pedido e o WhatsApp da loja recebe a mensagem completa (a resposta traz `registrado:false`).
+  Botão flutuante de WhatsApp (65 9294-2810) fica sempre na tela.
+- Pagamento ainda não existe: a parcela entra como "Conta a receber/pagar" e a observação diz "pagamento a combinar pelo WhatsApp".
+- **NF-e: o site NUNCA gera nota** (ordem do Alex, 02/12/2026). O pedido entra no Bling e o Alex decide a nota lá. O código não chama `gerar-nfe`
+  e há teste que garante isso. Os produtos do site ainda não estão ligados a produtos do Bling (itens entram como texto livre).
+- Variáveis na Vercel (nomes): `BLING_CLIENT_ID`, `BLING_CLIENT_SECRET`, `BLING_ACCESS_TOKEN`, `BLING_REFRESH_TOKEN` e o cofre dos tokens
+  (`BLOB_STORE_ID`, criada ao ligar o Vercel Blob privado `aleximportsmt-blob` ao projeto). Opcionais: `BLING_CANAL_IDLOJA`, `BLING_FORMA_PAGAMENTO_ID`.
+  Valores: só no cofre `G:\Meu Drive\GERAL\CREDENCIAIS-SEGURAS\chaves\APIs\BLING-SITE-ALEX.env` e na Vercel. Nunca no GitHub.
+- Por que o cofre: o Bling troca o refresh_token a cada renovação (o antigo morre). O código guarda o par novo em `bling/tokens.json` no Blob privado
+  (grátis, já na conta da Vercel, sem conta nova). Sem seed: na primeira renovação ele parte do refresh_token das variáveis. Alternativa: Redis REST (`KV_REST_API_URL`/`KV_REST_API_TOKEN`).
+- Testes: `npm run teste-bling` (sem rede) e `node scripts/bling_pedido_teste.js --confirmo` (cria um pedido de R$ 1,00 real; o app NÃO tem escopo para apagar pedido, então cancelar à mão no Bling).

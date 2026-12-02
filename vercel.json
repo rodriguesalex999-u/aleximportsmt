@@ -1,4 +1,5 @@
 {
+  "functions": { "api/pedido.js": { "maxDuration": 30 } },
   "rewrites": [
     { "source": "/c/:slug", "destination": "/" },
     { "source": "/p/:slug", "destination": "/" }

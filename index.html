@@ -231,6 +231,44 @@ footer a{color:#fff;text-decoration:underline}
   .wrap{padding:0 14px}
   .name{font-size:14px}
 }
+
+/* ---- Finalizar pedido (dentro do carrinho) ---- */
+.dr-form{flex:1;overflow:auto;padding:14px 20px 8px}
+.dr-form[hidden],.dr-f[hidden],.dr-list[hidden],.dr-done[hidden]{display:none}
+.dr-form h3{font-size:15px;margin:14px 0 8px}
+.dr-form h3:first-child{margin-top:0}
+.fl{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+.fi{width:100%;height:46px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.fi:focus{outline:none;border-color:var(--orange)}
+.fi.bad{border-color:#d92d20}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fr3{display:grid;grid-template-columns:1fr 90px;gap:10px}
+.fh{font-size:12px;color:var(--muted);margin-top:4px}
+.fm{font-size:13px;margin-top:8px;min-height:18px}
+.fm.err{color:#d92d20}
+.fretes{display:grid;gap:8px;margin-top:8px}
+.frete{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;cursor:pointer}
+.frete.on{border-color:var(--orange);background:#fff7f0}
+.frete input{accent-color:var(--orange)}
+.frete span{flex:1}
+.frete small{display:block;color:var(--muted);font-size:12px}
+.frete b{white-space:nowrap}
+.resumo{border-top:1px solid var(--line);margin-top:14px;padding-top:10px;display:grid;gap:6px;font-size:14px}
+.resumo div{display:flex;justify-content:space-between}
+.resumo .t{font-size:18px;font-weight:800}
+.dr-done{flex:1;overflow:auto;padding:28px 20px;display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center}
+.dr-done .ok{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:34px}
+.dr-done h3{font-size:20px}
+.dr-done .pid{font-size:22px;font-weight:800;letter-spacing:1px;background:#f1f2f4;border-radius:10px;padding:8px 16px}
+.dr-done .btn{width:100%}
+.lnk{background:none;color:var(--muted);text-decoration:underline;font-size:13px;padding:6px}
+.dr-ff{grid-template-columns:auto 1fr;align-items:center;padding-top:12px;padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+.dr-ff[hidden]{display:none}
+.dr-ff .btn{height:48px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 4px 16px rgba(0,0,0,.28);z-index:45;transition:transform .15s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:32px;height:32px}
 </style>
 </head>
 <body>
@@ -261,7 +299,7 @@ footer a{color:#fff;text-decoration:underline}
   <div class="hero-head"><h1>SuperOfertas Alex Imports</h1><span class="pill">🔥 Novidades toda semana</span></div>
   <div class="perks">
     <div class="perk"><div class="perk-ic">🛒</div><div><b>Sem login</b><small>Escolheu, comprou. Simples assim.</small></div></div>
-    <div class="perk"><div class="perk-ic">💬</div><div><b>Fale com a loja</b><small>Finalize seu pedido pelo WhatsApp</small></div></div>
+    <div class="perk"><div class="perk-ic">💬</div><div><b>Fale com a loja</b><small>Pedido com frete calculado na hora</small></div></div>
     <div class="perk"><div class="perk-ic">🚚</div><div><b>Envio para todo Brasil</b><small>Saindo de Mato Grosso</small></div></div>
   </div>
 </div></div>
@@ -310,16 +348,67 @@ footer a{color:#fff;text-decoration:underline}
 <!-- CARRINHO -->
 <div class="overlay" id="cov" onclick="closeCart()"></div>
 <aside class="drawer" id="drawer" aria-label="Carrinho">
-  <div class="dr-h"><b>Seu carrinho</b><button class="dr-x" onclick="closeCart()" aria-label="Fechar carrinho">×</button></div>
+  <div class="dr-h"><b id="drTitle">Seu carrinho</b><button class="dr-x" onclick="closeCart()" aria-label="Fechar carrinho">×</button></div>
   <div class="dr-list" id="cl"></div>
-  <div class="dr-f">
-    <div class="tot"><span>Total</span><span id="ct">R$ 0,00</span></div>
-    <button class="btn btn-wa" onclick="checkout()"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>Finalizar pelo WhatsApp</button>
-    <div class="note">Sem cadastro, sem senha. Você combina pagamento e entrega direto com a loja.</div>
+  <div class="dr-f" id="drCartF">
+    <div class="tot"><span>Subtotal</span><span id="ct">R$ 0,00</span></div>
+    <button class="btn btn-buy" onclick="abrirPedido()">Finalizar pedido</button>
+    <button class="lnk" onclick="checkoutWA()">Prefiro falar direto no WhatsApp</button>
+    <div class="note">Sem cadastro, sem senha. O frete é calculado no próximo passo.</div>
+  </div>
+
+  <form class="dr-form" id="df" hidden onsubmit="enviarPedido(event)" novalidate autocomplete="on">
+    <h3>Entrega</h3>
+    <label class="fl" for="fCep">CEP</label>
+    <input class="fi" id="fCep" name="postal-code" inputmode="numeric" autocomplete="postal-code" maxlength="9" placeholder="00000-000">
+    <div class="fh">Digite o CEP e o frete aparece na hora.</div>
+    <div class="fr3">
+      <div><label class="fl" for="fRua">Rua</label><input class="fi" id="fRua" autocomplete="address-line1" maxlength="100"></div>
+      <div><label class="fl" for="fNum">Número</label><input class="fi" id="fNum" maxlength="12" autocomplete="off"></div>
+    </div>
+    <label class="fl" for="fCompl">Complemento (opcional)</label>
+    <input class="fi" id="fCompl" maxlength="60" autocomplete="address-line2">
+    <label class="fl" for="fBairro">Bairro</label>
+    <input class="fi" id="fBairro" maxlength="60">
+    <div class="fr3">
+      <div><label class="fl" for="fCidade">Cidade</label><input class="fi" id="fCidade" maxlength="60" autocomplete="address-level2"></div>
+      <div><label class="fl" for="fUf">UF</label><input class="fi" id="fUf" maxlength="2" autocomplete="address-level1" style="text-transform:uppercase"></div>
+    </div>
+    <h3>Forma de envio</h3>
+    <div class="fretes" id="fretes"><div class="fh">Informe o CEP para ver as opções.</div></div>
+    <h3>Seus dados</h3>
+    <label class="fl" for="fNome">Nome completo</label>
+    <input class="fi" id="fNome" maxlength="80" autocomplete="name">
+    <div class="fr">
+      <div><label class="fl" for="fTel">WhatsApp</label><input class="fi" id="fTel" inputmode="tel" maxlength="16" autocomplete="tel" placeholder="(65) 90000-0000"></div>
+      <div><label class="fl" for="fCpf">CPF</label><input class="fi" id="fCpf" inputmode="numeric" maxlength="14" autocomplete="off" placeholder="000.000.000-00"></div>
+    </div>
+    <div class="fh">O CPF é exigido pela transportadora para emitir a etiqueta.</div>
+    <label class="fl" for="fEmail">E-mail (opcional)</label>
+    <input class="fi" id="fEmail" type="email" maxlength="100" autocomplete="email">
+    <div class="resumo" id="resumo"></div>
+    <div class="fm" id="fMsg" role="alert"></div>
+    <div class="note">O pagamento é combinado com a loja pelo WhatsApp depois do pedido.</div>
+  </form>
+  <div class="dr-f dr-ff" id="drFormF" hidden>
+    <button class="lnk" onclick="voltarCarrinho()">← Voltar</button>
+    <button class="btn btn-buy" id="btnEnviar" onclick="enviarPedido(event)">Enviar pedido</button>
+  </div>
+
+  <div class="dr-done" id="dd" hidden>
+    <div class="ok">✓</div>
+    <h3>Pedido registrado!</h3>
+    <div class="pid" id="ddId"></div>
+    <p id="ddTxt"></p>
+    <button class="btn btn-wa" id="ddWa" onclick="abrirWA()"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>Enviar pedido no WhatsApp</button>
+    <p class="note">Falta só este passo: toque no botão para a loja receber o seu pedido e combinar o pagamento.</p>
+    <button class="lnk" onclick="fimPedido()">Voltar à loja</button>
   </div>
 </aside>
 <div class="toast" id="toast" role="status"></div>
 
+<a class="wa-float" href="https://wa.me/556592942810?text=Ol%C3%A1!%20Vim%20pelo%20site%20Alex%20Imports%20MT." target="_blank" rel="noopener" aria-label="Falar com a Alex Imports MT pelo WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
+<script>/* catalogo.js: caminho absoluto no site oficial (as rotas /c/ e /p/ têm outro nível de pasta), relativo na prévia */document.write('<script src="'+(/(^|\.)aleximportsmt\.com\.br$|vercel\.app$|^localhost$/.test(location.hostname)?"/":"")+'catalogo.js"><\/script>')</script>
 <script>
 /* ===================== CONFIGURAÇÃO =====================
    Fotos e vídeos. Quando o link público do Cloudflare R2 (bucket alex-imports-mt)
@@ -331,69 +420,12 @@ const VIDEO_BASE = ROOT + "videos/";
 const WHATSAPP = "556592942810";
 
 /* ===================== CATÁLOGO =====================
-   Para cadastrar um produto novo, copie um bloco e altere os dados. */
-const CATEGORIAS = [
-  { id: "junta-motor",       nome: "Junta Motor",       icone: "⚙️" },
-  { id: "relogio-masculino", nome: "Relógio Masculino", icone: "⌚" }
-];
-
-const PRODUTOS = [
-  {
-    id: "relogio-poedagar-data-prova-dagua",
-    nome: "Relógio Masculino Poedagar Função Data Prova d'Água",
-    categoria: "relogio-masculino",
-    preco: 289.00,
-    selo: "NOVO",
-    video: "relogio-poedagar-data-prova-dagua.mp4",   // aparece primeiro na página do produto
-    youtube: "v9oz63v_ScM",                         // reserva: usado só se o vídeo não carregar
-    imagens: [
-      "relogio-poedagar-data-prova-dagua-1.webp",
-      "relogio-poedagar-data-prova-dagua-2.webp",
-      "relogio-poedagar-data-prova-dagua-3.webp",
-      "relogio-poedagar-data-prova-dagua-4.webp"
-    ],
-    destaques: [
-      "Caixa octogonal e pulseira em aço inoxidável",
-      "Mostrador azul com textura horizontal e data",
-      "Ponteiros e marcadores luminosos (brilham no escuro)",
-      "Resistente à água"
-    ],
-    descricao: "Relógio Poedagar de estilo clássico e sofisticado: caixa octogonal prateada, mostrador azul com textura em linhas horizontais e calendário de data. Os ponteiros e marcadores brilham no escuro, facilitando a leitura à noite, e a pulseira de aço inoxidável dá acabamento elegante para o trabalho, eventos e o dia a dia."
-  },
-  {
-    id: "relogio-poedagar-elite-tempus",
-    nome: "Relógio Masculino Poedagar Elite Tempus",
-    categoria: "relogio-masculino",
-    preco: 299.99,
-    selo: "NOVO",
-    imagens: [
-      "relogio-poedagar-elite-tempus-1.webp",
-      "relogio-poedagar-elite-tempus-2.webp",
-      "relogio-poedagar-elite-tempus-3.webp",
-      "relogio-poedagar-elite-tempus-4.webp"
-    ],
-    destaques: [
-      "Mostrador azul com subdiais e calendário",
-      "Caixa em aço com acabamento prateado",
-      "Pulseira em couro marrom com costura"
-    ],
-    descricao: "O Poedagar Elite Tempus une visual esportivo e elegante: mostrador azul com três subdiais, janela de data, caixa prateada e pulseira de couro marrom. Combina com o dia a dia e com ocasiões especiais."
-  },
-  {
-    id: "kit-junta-coletor-mufla-jet-yamaha-700",
-    nome: "Kit Junta Coletor + Junta Mufla Jet Yamaha 700 Carburação Dupla",
-    categoria: "junta-motor",
-    preco: 78.00,
-    selo: "PEÇA",
-    imagens: ["kit-junta-coletor-mufla-jet-yamaha-700-1.webp"],
-    destaques: [
-      "Kit com junta do coletor e junta da mufla",
-      "Para jet ski Yamaha 700 com carburação dupla",
-      "Ideal para manutenção e revisão do motor"
-    ],
-    descricao: "Kit de juntas para o sistema de escape do jet ski Yamaha 700 de carburação dupla. Inclui a junta do coletor e a junta da mufla, garantindo vedação na montagem e evitando vazamentos após a manutenção."
-  }
-];
+   Os produtos e categorias ficam em catalogo.json (fonte única, também usada pelo servidor
+   para conferir preço e calcular frete). Depois de mexer nele, rode: node scripts/gerar_catalogo.js
+   Categoria nova: node scripts/nova_categoria.js "Garrafa Térmica" "🧊"
+   Categoria sem produto não aparece no site. */
+const PRODUTOS = window.CATALOGO.produtos;
+const CATEGORIAS = window.CATALOGO.categorias.filter(c => PRODUTOS.some(p => p.categoria === c.id));
 
 /* ===================== LÓGICA ===================== */
 const $ = id => document.getElementById(id);
@@ -579,15 +611,129 @@ function renderCart(){
   $("ct").textContent = brl(total());
   $("cc").textContent = n;
   $("cc2").textContent = n; $("cc2").hidden = !n;
+  fretesOpcoes=[]; freteSel=null; if(typeof renderFretes==="function"){ renderFretes(); renderResumo(); }
 }
 function openCart(){ $("drawer").classList.add("open"); $("cov").classList.add("open"); document.body.classList.add("lock"); }
 function closeCart(){ $("drawer").classList.remove("open"); $("cov").classList.remove("open"); if(!aberto) document.body.classList.remove("lock"); }
-function checkout(){
+/* ---------- Finalizar pedido: carrinho -> dados + frete -> envio ao WhatsApp da loja ---------- */
+let freteSel = null, fretesOpcoes = [], cotacaoSeq = 0, waUrl = "", enviando = false;
+const soNum = s => String(s||"").replace(/\D/g,"");
+function view(v){ // "cart" | "form" | "done"
+  $("cl").hidden = v!=="cart"; $("drCartF").hidden = v!=="cart";
+  $("df").hidden = v!=="form"; $("drFormF").hidden = v!=="form";
+  $("dd").hidden = v!=="done";
+  $("drTitle").textContent = v==="cart" ? "Seu carrinho" : v==="form" ? "Finalizar pedido" : "Pedido enviado";
+}
+function abrirPedido(){
+  if(!cart.length){ toast("Adicione um produto primeiro"); return; }
+  view("form"); $("fMsg").textContent=""; renderResumo(); $("df").scrollTop = 0;
+  if(soNum($("fCep").value).length===8 && !fretesOpcoes.length) cotar();
+}
+function voltarCarrinho(){ view("cart"); }
+function checkoutWA(){
   if(!cart.length){ toast("Adicione um produto primeiro"); return; }
   const linhas = cart.map(c=>{ const p=prod(c.id); return `• ${c.q}x ${p.nome} — ${brl(p.preco*c.q)}`; });
-  const msg = `Olá! Quero fazer este pedido no site Alex Imports MT:\n\n${linhas.join("\n")}\n\nTotal: ${brl(total())}`;
+  const msg = `Olá! Quero fazer este pedido no site Alex Imports MT:\n\n${linhas.join("\n")}\n\nSubtotal: ${brl(total())}`;
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
 }
+function maskCep(v){ v=soNum(v).slice(0,8); return v.length>5 ? v.slice(0,5)+"-"+v.slice(5) : v; }
+function maskCpf(v){ v=soNum(v).slice(0,11); return v.replace(/(\d{3})(\d)/,"$1.$2").replace(/(\d{3})(\d)/,"$1.$2").replace(/(\d{3})(\d{1,2})$/,"$1-$2"); }
+function maskTel(v){ v=soNum(v).slice(0,11); if(v.length<=2) return v; if(v.length<=6) return `(${v.slice(0,2)}) ${v.slice(2)}`; if(v.length<=10) return `(${v.slice(0,2)}) ${v.slice(2,6)}-${v.slice(6)}`; return `(${v.slice(0,2)}) ${v.slice(2,7)}-${v.slice(7)}`; }
+function cpfOk(c){ c=soNum(c); if(c.length!==11||/^(\d)\1+$/.test(c)) return false; for(const t of [9,10]){ let s=0; for(let i=0;i<t;i++) s+=+c[i]*(t+1-i); if(((s*10)%11)%10!==+c[t]) return false; } return true; }
+function itensApi(){ return cart.map(c=>({id:c.id,q:c.q})); }
+async function api(caminho,corpo){
+  const ctrl = new AbortController(); const t = setTimeout(()=>ctrl.abort(), 20000);
+  try{
+    const r = await fetch(caminho, corpo ? {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(corpo),signal:ctrl.signal} : {signal:ctrl.signal});
+    let d=null; try{ d=await r.json(); }catch(e){}
+    if(!d) throw new Error("Sem resposta do servidor. Tente de novo ou fale pelo WhatsApp.");
+    if(!r.ok || !d.ok) throw new Error(d.erro || "Erro. Tente de novo.");
+    return d;
+  }catch(e){ if(e.name==="AbortError") throw new Error("Demorou demais. Tente de novo."); throw e; }
+  finally{ clearTimeout(t); }
+}
+function msgForm(t,erro){ const m=$("fMsg"); m.textContent=t||""; m.className="fm"+(erro?" err":""); }
+async function aoDigitarCep(){
+  const el=$("fCep"); el.value = maskCep(el.value);
+  freteSel=null; fretesOpcoes=[]; renderFretes(); renderResumo();
+  if(soNum(el.value).length!==8) return;
+  const seq = ++cotacaoSeq;
+  try{ const d = await api("/api/cep?cep="+soNum(el.value));
+    if(seq!==cotacaoSeq) return;
+    if(d.rua && !$("fRua").value) $("fRua").value=d.rua;
+    if(d.bairro && !$("fBairro").value) $("fBairro").value=d.bairro;
+    if(d.cidade) $("fCidade").value=d.cidade;
+    if(d.uf) $("fUf").value=d.uf;
+    if(!$("fRua").value) $("fRua").focus(); else $("fNum").focus();
+  }catch(e){ /* endereço à mão; o frete ainda tenta */ }
+  cotar(seq);
+}
+async function cotar(seq){
+  seq = seq || ++cotacaoSeq;
+  const cep = soNum($("fCep").value);
+  $("fretes").innerHTML = '<div class="fh">Calculando frete…</div>';
+  try{
+    const d = await api("/api/frete",{cep,itens:itensApi()});
+    if(seq!==cotacaoSeq) return;
+    fretesOpcoes = d.opcoes; freteSel = d.opcoes[0].servico; renderFretes(); renderResumo(); msgForm("");
+  }catch(e){
+    if(seq!==cotacaoSeq) return;
+    fretesOpcoes=[]; freteSel=null; $("fretes").innerHTML = '<div class="fh">Não foi possível calcular o frete.</div>'; renderResumo(); msgForm(e.message,true);
+  }
+}
+function renderFretes(){
+  if(!fretesOpcoes.length){ $("fretes").innerHTML='<div class="fh">Informe o CEP para ver as opções.</div>'; return; }
+  $("fretes").innerHTML = fretesOpcoes.map(o=>`<label class="frete ${o.servico===freteSel?'on':''}"><input type="radio" name="frete" value="${o.servico}" ${o.servico===freteSel?'checked':''} onchange="escolherFrete(${o.servico})"><span>${esc(o.nome)}<small>${o.prazo_dias?`cerca de ${o.prazo_dias} dias úteis`:"prazo a confirmar"}</small></span><b>${brl(o.preco_centavos/100)}</b></label>`).join("");
+}
+function escolherFrete(s){ freteSel=s; renderFretes(); renderResumo(); }
+function renderResumo(){
+  const f = fretesOpcoes.find(o=>o.servico===freteSel);
+  $("resumo").innerHTML = `<div><span>Produtos</span><span>${brl(total())}</span></div><div><span>Frete</span><span>${f?brl(f.preco_centavos/100):"—"}</span></div><div class="t"><span>Total</span><span>${f?brl(total()+f.preco_centavos/100):brl(total())}</span></div>`;
+}
+function validar(){
+  const falta=[]; const marca=(id,ruim)=>{ $(id).classList.toggle("bad",!!ruim); if(ruim) falta.push(id); };
+  marca("fCep", soNum($("fCep").value).length!==8);
+  marca("fRua", !$("fRua").value.trim()); marca("fNum", !$("fNum").value.trim());
+  marca("fBairro", !$("fBairro").value.trim()); marca("fCidade", !$("fCidade").value.trim());
+  marca("fUf", !/^[A-Za-z]{2}$/.test($("fUf").value.trim()));
+  marca("fNome", $("fNome").value.trim().split(/\s+/).filter(Boolean).length<2);
+  const tel=soNum($("fTel").value); marca("fTel", tel.length<10||tel.length>11);
+  marca("fCpf", !cpfOk($("fCpf").value));
+  const em=$("fEmail").value.trim(); marca("fEmail", em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em));
+  return falta;
+}
+async function enviarPedido(ev){
+  if(ev) ev.preventDefault();
+  if(enviando) return;
+  if(!cart.length){ msgForm("Seu carrinho está vazio.",true); return; }
+  const falta = validar();
+  if(falta.length){ msgForm("Confira os campos em vermelho.",true); $(falta[0]).focus(); return; }
+  if(!freteSel){ msgForm("Escolha a forma de envio (informe o CEP).",true); return; }
+  enviando=true; const b=$("btnEnviar"); b.disabled=true; b.textContent="Enviando…"; msgForm("");
+  try{
+    const d = await api("/api/pedido",{
+      itens: itensApi(), servico: freteSel,
+      cliente:{nome:$("fNome").value, telefone:soNum($("fTel").value), cpf:soNum($("fCpf").value), email:$("fEmail").value},
+      endereco:{cep:soNum($("fCep").value), rua:$("fRua").value, numero:$("fNum").value, complemento:$("fCompl").value, bairro:$("fBairro").value, cidade:$("fCidade").value, uf:$("fUf").value}
+    });
+    waUrl = d.whatsapp_url;
+    $("ddId").textContent = d.pedido_id;
+    $("ddTxt").textContent = `Total ${brl(d.total_centavos/100)} (produtos ${brl(d.subtotal_centavos/100)} + frete ${brl(d.frete_centavos/100)}).`;
+    cart=[]; save(); renderCart(); view("done");
+    abrirWA();
+  }catch(e){
+    msgForm(e.message,true);
+    if(/frete mudou/i.test(e.message)) cotar();
+  }finally{ enviando=false; b.disabled=false; b.textContent="Enviar pedido"; }
+}
+function abrirWA(){ if(waUrl) window.open(waUrl,"_blank","noopener"); }
+function fimPedido(){ closeCart(); view("cart"); }
+(function(){
+  $("fCep").addEventListener("input",aoDigitarCep);
+  $("fCpf").addEventListener("input",e=>{ e.target.value=maskCpf(e.target.value); });
+  $("fTel").addEventListener("input",e=>{ e.target.value=maskTel(e.target.value); });
+  $("df").addEventListener("input",e=>{ if(e.target.classList) e.target.classList.remove("bad"); });
+})();
 function copyLink(){
   const url = HOST_PROD ? location.origin + urlDe("c",catAtual) : location.href.split("#")[0] + "#" + catAtual;
   try{ navigator.clipboard.writeText(url).then(()=>toast("Link copiado ✓"),()=>toast(url)); }catch(e){ toast(url); }

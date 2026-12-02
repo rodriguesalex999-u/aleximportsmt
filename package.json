@@ -1,0 +1,17 @@
+{
+  "name": "aleximportsmt",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Site Alex Imports MT: vitrine estática + funções da Vercel (frete Melhor Envios e pedido)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "catalogo": "node scripts/gerar_catalogo.js",
+    "teste": "node scripts/testar_api.js",
+    "teste-bling": "node scripts/testar_bling.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}
