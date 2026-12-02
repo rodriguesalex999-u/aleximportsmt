@@ -110,3 +110,8 @@ Categorias atuais: **Junta Motor** (`junta-motor`) e **Relógio Masculino** (`re
 - Por que o cofre: o Bling troca o refresh_token a cada renovação (o antigo morre). O código guarda o par novo em `bling/tokens.json` no Blob privado
   (grátis, já na conta da Vercel, sem conta nova). Sem seed: na primeira renovação ele parte do refresh_token das variáveis. Alternativa: Redis REST (`KV_REST_API_URL`/`KV_REST_API_TOKEN`).
 - Testes: `npm run teste-bling` (sem rede) e `node scripts/bling_pedido_teste.js --confirmo` (cria um pedido de R$ 1,00 real; o app NÃO tem escopo para apagar pedido, então cancelar à mão no Bling).
+
+## 9. Categoria Garrafa Térmica (02/12/2026)
+- 14 produtos da categoria "Garrafa Termica" do Bling (id 14537195), lidos pela API. Cada produto do `catalogo.json` tem o campo `codigo` = código do Bling (EAN). O servidor repassa o `codigo` ao pedido do Bling, então o item entra ligado ao produto cadastrado.
+- Nome, preço, descrição, peso e medidas vieram do Bling; fotos vieram dos links do próprio Bling, tratadas para WebP 1080x1080 (sem IA de super-resolução; as originais são 800x800).
+- Atenção: no Bling todos os 14 estão com peso 0,3 kg e 11x2x16 cm (valor padrão, não é a medida real). O frete do site usa esses números: corrigir no Bling e no `catalogo.json` antes de confiar no frete.

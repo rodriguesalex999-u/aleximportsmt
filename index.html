@@ -543,6 +543,7 @@ function openP(id,push){
       <div class="pd">
         <span class="cat-lbl">${esc(catNome(p.categoria))}</span>
         <h2>${esc(p.nome)}</h2>
+        ${p.codigo?`<div class="cod" style="font-size:12px;color:#6b7280;margin:-4px 0 8px">Código ${esc(p.codigo)}</div>`:""}
         <div class="pricebox"><div class="price">${brl(p.preco)}</div><small>Finalize pelo WhatsApp e combine pagamento e entrega</small></div>
         <ul>${p.destaques.map(d=>`<li>${esc(d)}</li>`).join("")}</ul>
         <div class="qty">Quantidade <div><button onclick="chQ(-1)" aria-label="Diminuir">−</button><span id="qv">1</span><button onclick="chQ(1)" aria-label="Aumentar">+</button></div></div>

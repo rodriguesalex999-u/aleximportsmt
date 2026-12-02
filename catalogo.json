@@ -9,6 +9,11 @@
       "id": "relogio-masculino",
       "nome": "Relógio Masculino",
       "icone": "⌚"
+    },
+    {
+      "id": "garrafa-termica",
+      "nome": "Garrafa Térmica",
+      "icone": "🧊"
     }
   ],
   "produtos": [
@@ -80,6 +85,304 @@
       "comprimento": 16,
       "largura": 11,
       "altura": 4
+    },
+    {
+      "id": "garrafa-1-litro-linda-para-salao-de-beleza",
+      "codigo": "7896947235888",
+      "nome": "Garrafa 1 Litro Linda para salão de beleza",
+      "categoria": "garrafa-termica",
+      "preco": 269.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-1-litro-linda-para-salao-de-beleza-1.webp",
+        "garrafa-1-litro-linda-para-salao-de-beleza-2.webp"
+      ],
+      "destaques": [
+        "Capacidade de 1 litro",
+        "Design elegante, para bebidas quentes na temperatura ideal"
+      ],
+      "descricao": "Desfrute do sabor perfeito das suas bebidas quentes com a Garrafa Térmica 1 Litro . Esta garrafa é a escolha ideal para manter suas bebidas na temperatura ideal com elegância e praticidade. Características Destacadas: Design Elegante: Com um design sofisticado, esta garrafa se adapta harmoniosamente a qualquer ambiente, adicionando um toque de classe à sua rotina diária. Capacidade Generosa: Com 1 litro de capacidade, é perfeita para compartilhar suas bebidas quentes com amigos e familiares ou para mantê-las aquecidas ao longo do dia.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-1-litro-para-cafe-e-cha",
+      "codigo": "7896947232887",
+      "nome": "Garrafa Térmica 1 Litro Para Cafe e Cha",
+      "categoria": "garrafa-termica",
+      "preco": 389.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-1-litro-para-cafe-e-cha-1.webp"
+      ],
+      "destaques": [
+        "Garrafa térmica de bomba com sistema que não pinga",
+        "Exterior em inox com camada protetora de verniz contra manchas",
+        "Mantém líquidos quentes ou frios por mais tempo"
+      ],
+      "descricao": "garrafa térmica de bomba com exclusivo sistema que não pinga, seu exterior em inox possui uma camada protetora de verniz que evita possíveis manchas, é ideal para acompanhar a rotina diária, trazendo qualidade e eficiência para os ambientes residenciais ou corporativos. Com a confiança e qualidade dos produtos Termolar, apresenta conservação térmica diferenciada, o que garantirá líquidos quentes ou frios por muito mais tempo",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-escura-1-litro-pratica-aqua-quente",
+      "codigo": "7896947233228",
+      "nome": "Garrafa Térmica escura 1 Litro pratica Aqua Quente",
+      "categoria": "garrafa-termica",
+      "preco": 189.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-escura-1-litro-pratica-aqua-quente-1.webp"
+      ],
+      "destaques": [
+        "Capacidade de 1 litro",
+        "Conserva bebidas quentes ou frias por mais tempo",
+        "Para café, chá, água e sucos"
+      ],
+      "descricao": "A Garrafa Térmica 1 Litro é ideal para conservar bebidas quentes ou frias por mais tempo, proporcionando praticidade e funcionalidade no dia a dia. Com capacidade de 1 litro, é indicada para café, chá, água, sucos e outras bebidas. Com design moderno e acabamento , combina facilmente com diferentes ambientes e ocasiões, sendo uma excelente opção para uso em residências, escritórios, empresas, reuniões e momentos de lazer.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-1-litro-estilosa-para-clinicas-e-esteticas",
+      "codigo": "7896947235666",
+      "nome": "Garrafa Térmica 1 Litro estilosa Para clinicas e esteticas",
+      "categoria": "garrafa-termica",
+      "preco": 219.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-1-litro-estilosa-para-clinicas-e-esteticas-1.webp",
+        "garrafa-termica-1-litro-estilosa-para-clinicas-e-esteticas-2.webp"
+      ],
+      "destaques": [
+        "Capacidade de 1 litro",
+        "Excelente isolamento térmico para bebidas quentes e frias",
+        "Design elegante"
+      ],
+      "descricao": "Garrafa Térmica 1 Litro - a solução perfeita para manter suas bebidas na temperatura ideal por mais tempo. Esta garrafa térmica de 1 litro combina funcionalidade e estilo em um design elegante , complementando qualquer ambiente. Características principais: Capacidade de 1 litro - ideal para uso individual ou para servir várias pessoas Excelente isolamento térmico para bebidas quentes e frias",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-1-8-litros-para-escritorio-comercial",
+      "codigo": "7896947233884",
+      "nome": "Garrafa Térmica 1,8 Litros Para Escritório comercial",
+      "categoria": "garrafa-termica",
+      "preco": 339.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-1-8-litros-para-escritorio-comercial-1.webp",
+        "garrafa-termica-1-8-litros-para-escritorio-comercial-2.webp"
+      ],
+      "destaques": [
+        "Capacidade de 1,8 litro",
+        "Ampola térmica que conserva a temperatura",
+        "Alça ergonômica para transporte e tampa prática para servir"
+      ],
+      "descricao": "A Garrafa Térmica 1,8 Litros é ideal para conservar bebidas quentes ou frias por muito mais tempo com praticidade e eficiência. Produzida com material resistente e design funcional, conta com sistema de servir fácil e capacidade perfeita para o dia a dia, escritórios, cozinhas, áreas de café e ambientes comerciais. Seu acabamento moderno proporciona mais elegância à mesa, enquanto a ampola térmica auxilia na conservação da temperatura das bebidas. Possui alça ergonômica para transporte e tampa prática para servir com conforto e segurança. Indicada para café, chá, leite, água e outras bebidas.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-1-8-litros-para-salas-comercial-e-ambientes",
+      "codigo": "7896947235116",
+      "nome": "Garrafa Térmica 1,8 Litros Para salas comercial e Ambientes",
+      "categoria": "garrafa-termica",
+      "preco": 339.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-1-8-litros-para-salas-comercial-e-ambientes-1.webp"
+      ],
+      "destaques": [
+        "Capacidade de 1,8 litro",
+        "Ampola térmica que conserva a temperatura",
+        "Alça ergonômica para transporte e tampa prática para servir"
+      ],
+      "descricao": "A Garrafa Térmica 1,8 Litros é ideal para conservar bebidas quentes ou frias por muito mais tempo com praticidade e eficiência. Produzida com material resistente e design funcional, conta com sistema de servir fácil e capacidade perfeita para o dia a dia, escritórios, cozinhas, áreas de café e ambientes comerciais. Seu acabamento moderno proporciona mais elegância à mesa, enquanto a ampola térmica auxilia na conservação da temperatura das bebidas. Possui alça ergonômica para transporte e tampa prática para servir com conforto e segurança. Indicada para café, chá, leite, água e outras bebidas.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-2-5-litros-para-passeio-no-parque",
+      "codigo": "7896947233778",
+      "nome": "Garrafa Térmica 2,5 Litros Para Passeio no Parque",
+      "categoria": "garrafa-termica",
+      "preco": 189.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-2-5-litros-para-passeio-no-parque-1.webp"
+      ],
+      "destaques": [
+        "Capacidade de 2,5 litros",
+        "Conserva bebidas quentes ou frias por mais tempo",
+        "Para água, café, chá e sucos"
+      ],
+      "descricao": "A Garrafa Térmica 2,5 Litros é ideal para armazenar, transportar e conservar bebidas quentes ou frias por mais tempo. Com capacidade de 2,5 litros, é uma excelente opção para uso doméstico, profissional, eventos, reuniões, churrascos, viagens e momentos de lazer. Seu design moderno e funcional proporciona praticidade no transporte e no manuseio, sendo indicada para água, café, chá, sucos e outras bebidas.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-com-parede-dupla-350-ml-escura",
+      "codigo": "7896947235338",
+      "nome": "Garrafa Térmica com Parede Dupla 350 ml escura",
+      "categoria": "garrafa-termica",
+      "preco": 279.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-com-parede-dupla-350-ml-escura-1.webp"
+      ],
+      "destaques": [
+        "Capacidade de 350 ml",
+        "Parede dupla a vácuo que mantém a temperatura por horas",
+        "Resistente à ferrugem"
+      ],
+      "descricao": "Compactas e lindas. Esta é uma garrafa térmica feita de camada dupla, resistente à ferrugem e durável por anos de uso diário. A isolação dupla da parede à vácuo conserva a temperatura do líquido na garrafa, mantendo os na mesma temperatura por horas.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-com-parede-dupla-350-ml-para-academia",
+      "codigo": "7896947235444",
+      "nome": "Garrafa Térmica com Parede Dupla 350 ml Para academia",
+      "categoria": "garrafa-termica",
+      "preco": 279.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-com-parede-dupla-350-ml-para-academia-1.webp"
+      ],
+      "destaques": [
+        "Capacidade de 350 ml",
+        "Parede dupla a vácuo que mantém a temperatura por horas",
+        "Resistente à ferrugem"
+      ],
+      "descricao": "Compactas e lindas. Esta é uma garrafa térmica feita de camada dupla, resistente à ferrugem e durável por anos de uso diário. A isolação dupla da parede à vácuo conserva a temperatura do líquido na garrafa, mantendo os na mesma temperatura por horas.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-exata-grande-e-economica1-8-litro",
+      "codigo": "7896947235222",
+      "nome": "Garrafa Térmica Exata grande e economica1,8 Litro",
+      "categoria": "garrafa-termica",
+      "preco": 289.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-exata-grande-e-economica1-8-litro-1.webp"
+      ],
+      "destaques": [
+        "Capacidade de 1,8 litro",
+        "Ampola térmica que conserva a temperatura",
+        "Alça ergonômica para transporte e tampa prática para servir"
+      ],
+      "descricao": "A Garrafa Térmica 1,8 Litros é ideal para conservar bebidas quentes ou frias por muito mais tempo com praticidade e eficiência. Produzida com material resistente e design funcional, conta com sistema de servir fácil e capacidade perfeita para o dia a dia, escritórios, cozinhas, áreas de café e ambientes comerciais. Seu acabamento moderno proporciona mais elegância à mesa, enquanto a ampola térmica auxilia na conservação da temperatura das bebidas. Possui alça ergonômica para transporte e tampa prática para servir com conforto e segurança. Indicada para café, chá, leite, água e outras bebidas.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-grande-5-litros-para-acampamento",
+      "codigo": "7896947235772",
+      "nome": "Garrafa Térmica Grande 5 Litros para acampamento",
+      "categoria": "garrafa-termica",
+      "preco": 239.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-grande-5-litros-para-acampamento-1.webp"
+      ],
+      "destaques": [
+        "Capacidade de 5 litros",
+        "Isolamento térmico em PU",
+        "Copo protetor e dosador acoplado"
+      ],
+      "descricao": "O produto com isolamento térmico em PU, que garante alta resistência e durabilidade. Possui Rolha Clean que não acumula resíduos, bocal direcionador de fluxo com borda corta pingo, removível e de fácil higienização, e copo protetor e dosador acoplado através de encaixe rápido. Apresenta toda a praticidade e comodidade para tornar os momentos ao ar livre ainda mais confortáveis: fundo com rebaixo para auxiliar o ato de servir, e encaixe temporário do copo Supertermo para facilitar o manuseio do produto ao enchê-lo.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-linda-para-cafe-da-tarde-1-0-l",
+      "codigo": "7896947233112",
+      "nome": "Garrafa Térmica linda para café da tarde 1,0 L",
+      "categoria": "garrafa-termica",
+      "preco": 289.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-linda-para-cafe-da-tarde-1-0-l-1.webp"
+      ],
+      "destaques": [
+        "Capacidade de 1 litro",
+        "Mantém café, chá e água na temperatura por mais tempo",
+        "Para casa, escritório e ambientes profissionais"
+      ],
+      "descricao": "A Garrafa Térmica 1,0 L é ideal para manter café, chá, água e outras bebidas na temperatura adequada por mais tempo. Com design moderno e acabamento, combina praticidade e elegância para o uso diário. Sua capacidade de 1 litro é adequada para servir bebidas em casa, no escritório ou em ambientes profissionais, como cafeterias, restaurantes e hotéis.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-linda-para-cha-da-tarde-1-0-l",
+      "codigo": "7896947232993",
+      "nome": "Garrafa Térmica linda para chá da tarde 1,0 L",
+      "categoria": "garrafa-termica",
+      "preco": 289.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-linda-para-cha-da-tarde-1-0-l-1.webp"
+      ],
+      "destaques": [
+        "Capacidade de 1 litro",
+        "Mantém café, chá e água na temperatura por mais tempo",
+        "Para casa, escritório e ambientes profissionais"
+      ],
+      "descricao": "A Garrafa Térmica 1,0 L é ideal para manter café, chá, água e outras bebidas na temperatura adequada por mais tempo. Com design moderno e acabamento, combina praticidade e elegância para o uso diário. Sua capacidade de 1 litro é adequada para servir bebidas em casa, no escritório ou em ambientes profissionais, como cafeterias, restaurantes e hotéis.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "garrafa-termica-top-2-5-litros-para-caminhada",
+      "codigo": "7896947235550",
+      "nome": "Garrafa Térmica Top 2,5 Litros Para caminhada",
+      "categoria": "garrafa-termica",
+      "preco": 319.99,
+      "selo": "NOVO",
+      "imagens": [
+        "garrafa-termica-top-2-5-litros-para-caminhada-1.webp",
+        "garrafa-termica-top-2-5-litros-para-caminhada-2.webp",
+        "garrafa-termica-top-2-5-litros-para-caminhada-3.webp"
+      ],
+      "destaques": [
+        "Capacidade de 2,5 litros",
+        "Duas alças: uma móvel para transportar e uma fixa para servir",
+        "Bico móvel que direciona o fluxo e bocal grande"
+      ],
+      "descricao": "Seu companheiro de tereré, sucos e chás gelados está de volta. E ainda melhor! A Jarra Térmica Top 2,5 Litros apresenta toda a praticidade e comodidade para tornar os momentos ao ar livre ainda mais confortáveis. Possui duas alças, sendo um móvel para facilitar o transporte e uma fixa que ajudar a servir. Contém bico móvel que direciona o fluxo ao servir e possui um bocal grande para facilitar a reposição da sua bebida preferida. A Jarra Térmica 2,5 Litros Azul é o companheiro ideal para o tereré, chá gelado em família e também para o suco fresquinho dos pequenos no final de semana.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
     }
   ]
 }

@@ -23,6 +23,7 @@ for (const p of cat.produtos) {
   if (!catIds.has(p.categoria)) erros.push(q + 'categoria não existe: ' + p.categoria);
   if (!(p.preco > 0 && p.preco < 100000)) erros.push(q + 'preço inválido');
   if (!p.nome) erros.push(q + 'sem nome');
+  if (p.codigo !== undefined && !/^[A-Za-z0-9._-]{1,60}$/.test(String(p.codigo))) erros.push(q + 'código (Bling) inválido');
   if (!Array.isArray(p.imagens) || !p.imagens.length) erros.push(q + 'sem imagens');
   for (const f of p.imagens || []) if (!fs.existsSync(path.join(raiz, 'imagens', f))) erros.push(q + 'imagem não existe: ' + f);
   if (p.video && !fs.existsSync(path.join(raiz, 'videos', p.video))) erros.push(q + 'vídeo não existe: ' + p.video);
