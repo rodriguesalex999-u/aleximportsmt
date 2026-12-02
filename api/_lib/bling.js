@@ -194,6 +194,8 @@ function montarPedido(p, contatoId) {
   const itens = p.itens.map(i => ({
     codigo: String(i.codigo || i.id).slice(0, 60), descricao: i.nome.slice(0, 120), unidade: 'Un',
     quantidade: i.q, valor: reais(i.preco_centavos),
+    // com o id do produto o Bling liga o item ao cadastro (só com o código ele tenta cadastrar outro e dá erro 'código já existe')
+    ...(i.bling_id ? { produto: { id: Number(i.bling_id) } } : {}),
   }));
   return {
     numeroLoja: p.id, data: hoje, dataSaida: hoje, dataPrevista: hojeCuiaba(p.frete.prazo_dias || 0),

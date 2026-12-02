@@ -22,7 +22,7 @@ function resolverItens(brutos) {
     const p = porId.get(id);
     if (q > 20) throw erro('Quantidade inválida');
     itens.push({
-      id, nome: p.nome, q, ...(p.codigo ? { codigo: String(p.codigo) } : {}),
+      id, nome: p.nome, q, ...(p.codigo ? { codigo: String(p.codigo) } : {}), ...(p.bling_id ? { bling_id: Number(p.bling_id) } : {}),
       preco_centavos: Math.round(p.preco * 100),
       peso: p.peso, comprimento: p.comprimento, largura: p.largura, altura: p.altura,
     });

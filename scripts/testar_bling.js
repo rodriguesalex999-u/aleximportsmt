@@ -29,8 +29,8 @@ const resp = (status, obj) => ({ ok: status < 400, status, text: async () => JSO
   t('canal do site (idLoja 203576964)', corpo.loja.id === 203576964);
   t('numeroLoja = número AI do pedido', corpo.numeroLoja === 'AI-TESTE1');
   { const { resolverItens } = require('../api/_lib/catalogo.js'); const g = resolverItens([{ id: 'garrafa-termica-1-litro-para-cafe-e-cha', q: 1 }]).itens[0];
-    t('item do catálogo leva o código do Bling (EAN)', g.codigo === '7896947232887', g.codigo);
-    t('pedido no Bling usa o código do produto', bling.montarPedido({ ...pedidoExemplo, itens: [{ ...g, preco_centavos: g.preco_centavos }] }, 111).itens[0].codigo === '7896947232887'); }
+    t('item do catálogo leva o código do Bling (EAN)', g.codigo === '7896947232887' && g.bling_id > 0, g.codigo);
+    t('pedido no Bling usa o código do produto', bling.montarPedido({ ...pedidoExemplo, itens: [{ ...g, preco_centavos: g.preco_centavos }] }, 111).itens[0].codigo === '7896947232887' && bling.montarPedido({ ...pedidoExemplo, itens: [g] }, 111).itens[0].produto.id === g.bling_id); }
   t('item com valor em reais e quantidade', corpo.itens[0].valor === 289 && corpo.itens[0].quantidade === 2);
   t('parcela = total (produtos + frete)', corpo.parcelas[0].valor === 606.28 && Math.abs(corpo.itens[0].valor * 2 + corpo.transporte.frete - corpo.parcelas[0].valor) < 0.005);
   t('frete e etiqueta de entrega', corpo.transporte.frete === 28.28 && corpo.transporte.etiqueta.cep === '01310100');

@@ -89,6 +89,7 @@
     {
       "id": "garrafa-1-litro-linda-para-salao-de-beleza",
       "codigo": "7896947235888",
+      "bling_id": 16716177061,
       "nome": "Garrafa 1 Litro Linda para salão de beleza",
       "categoria": "garrafa-termica",
       "preco": 269.99,
@@ -110,6 +111,7 @@
     {
       "id": "garrafa-termica-1-litro-para-cafe-e-cha",
       "codigo": "7896947232887",
+      "bling_id": 16716051158,
       "nome": "Garrafa Térmica 1 Litro Para Cafe e Cha",
       "categoria": "garrafa-termica",
       "preco": 389.99,
@@ -131,6 +133,7 @@
     {
       "id": "garrafa-termica-escura-1-litro-pratica-aqua-quente",
       "codigo": "7896947233228",
+      "bling_id": 16716067101,
       "nome": "Garrafa Térmica escura 1 Litro pratica Aqua Quente",
       "categoria": "garrafa-termica",
       "preco": 189.99,
@@ -152,6 +155,7 @@
     {
       "id": "garrafa-termica-1-litro-estilosa-para-clinicas-e-esteticas",
       "codigo": "7896947235666",
+      "bling_id": 16716167662,
       "nome": "Garrafa Térmica 1 Litro estilosa Para clinicas e esteticas",
       "categoria": "garrafa-termica",
       "preco": 219.99,
@@ -174,6 +178,7 @@
     {
       "id": "garrafa-termica-1-8-litros-para-escritorio-comercial",
       "codigo": "7896947233884",
+      "bling_id": 16716088323,
       "nome": "Garrafa Térmica 1,8 Litros Para Escritório comercial",
       "categoria": "garrafa-termica",
       "preco": 339.99,
@@ -196,6 +201,7 @@
     {
       "id": "garrafa-termica-1-8-litros-para-salas-comercial-e-ambientes",
       "codigo": "7896947235116",
+      "bling_id": 16716092517,
       "nome": "Garrafa Térmica 1,8 Litros Para salas comercial e Ambientes",
       "categoria": "garrafa-termica",
       "preco": 339.99,
@@ -217,6 +223,7 @@
     {
       "id": "garrafa-termica-2-5-litros-para-passeio-no-parque",
       "codigo": "7896947233778",
+      "bling_id": 16716077477,
       "nome": "Garrafa Térmica 2,5 Litros Para Passeio no Parque",
       "categoria": "garrafa-termica",
       "preco": 189.99,
@@ -238,6 +245,7 @@
     {
       "id": "garrafa-termica-com-parede-dupla-350-ml-escura",
       "codigo": "7896947235338",
+      "bling_id": 16716106612,
       "nome": "Garrafa Térmica com Parede Dupla 350 ml escura",
       "categoria": "garrafa-termica",
       "preco": 279.99,
@@ -259,6 +267,7 @@
     {
       "id": "garrafa-termica-com-parede-dupla-350-ml-para-academia",
       "codigo": "7896947235444",
+      "bling_id": 16716107611,
       "nome": "Garrafa Térmica com Parede Dupla 350 ml Para academia",
       "categoria": "garrafa-termica",
       "preco": 279.99,
@@ -280,6 +289,7 @@
     {
       "id": "garrafa-termica-exata-grande-e-economica1-8-litro",
       "codigo": "7896947235222",
+      "bling_id": 16716100471,
       "nome": "Garrafa Térmica Exata grande e economica1,8 Litro",
       "categoria": "garrafa-termica",
       "preco": 289.99,
@@ -301,6 +311,7 @@
     {
       "id": "garrafa-termica-grande-5-litros-para-acampamento",
       "codigo": "7896947235772",
+      "bling_id": 16716173740,
       "nome": "Garrafa Térmica Grande 5 Litros para acampamento",
       "categoria": "garrafa-termica",
       "preco": 239.99,
@@ -322,6 +333,7 @@
     {
       "id": "garrafa-termica-linda-para-cafe-da-tarde-1-0-l",
       "codigo": "7896947233112",
+      "bling_id": 16716057820,
       "nome": "Garrafa Térmica linda para café da tarde 1,0 L",
       "categoria": "garrafa-termica",
       "preco": 289.99,
@@ -343,6 +355,7 @@
     {
       "id": "garrafa-termica-linda-para-cha-da-tarde-1-0-l",
       "codigo": "7896947232993",
+      "bling_id": 16716056880,
       "nome": "Garrafa Térmica linda para chá da tarde 1,0 L",
       "categoria": "garrafa-termica",
       "preco": 289.99,
@@ -364,6 +377,7 @@
     {
       "id": "garrafa-termica-top-2-5-litros-para-caminhada",
       "codigo": "7896947235550",
+      "bling_id": 16716154945,
       "nome": "Garrafa Térmica Top 2,5 Litros Para caminhada",
       "categoria": "garrafa-termica",
       "preco": 319.99,

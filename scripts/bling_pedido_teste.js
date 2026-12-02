@@ -11,7 +11,7 @@ const bling = require('../api/_lib/bling.js');
 const CPF_TESTE = '52998224725'; // CPF de teste válido (não é de pessoa real)
 (async () => {
   const p = {
-    id: 'AI-TESTE' + Math.floor(Math.random() * 90 + 10), itens: [{ id: 'teste-integracao', nome: 'TESTE DE INTEGRACAO SITE (apagar)', q: 1, preco_centavos: 100 }],
+    id: 'AI-TESTE' + Math.floor(Math.random() * 90 + 10), itens: [{ id: 'teste-integracao', ...(process.env.TESTE_CODIGO ? { codigo: process.env.TESTE_CODIGO, bling_id: Number(process.env.TESTE_BLING_ID) } : {}), nome: 'TESTE DE INTEGRACAO SITE (apagar)', q: 1, preco_centavos: 100 }],
     subtotal_centavos: 100, frete: { servico: 0, nome: 'Teste', preco_centavos: 0, prazo_dias: 1 }, total_centavos: 100,
     cliente: { nome: 'Teste Integracao Site', telefone: '65999999999', cpf: CPF_TESTE, email: '' },
     endereco: { cep: '78015140', rua: 'Rua de Teste', numero: '1', complemento: '', bairro: 'Centro', cidade: 'Cuiabá', uf: 'MT' },
