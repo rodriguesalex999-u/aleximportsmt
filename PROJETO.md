@@ -115,3 +115,9 @@ Categorias atuais: **Junta Motor** (`junta-motor`) e **Relógio Masculino** (`re
 - 14 produtos da categoria "Garrafa Termica" do Bling (id 14537195), lidos pela API. Cada produto do `catalogo.json` tem o campo `codigo` = código do Bling (EAN). O servidor repassa o `codigo` ao pedido do Bling, então o item entra ligado ao produto cadastrado.
 - Nome, preço, descrição, peso e medidas vieram do Bling; fotos vieram dos links do próprio Bling, tratadas para WebP 1080x1080 (sem IA de super-resolução; as originais são 800x800).
 - Atenção: no Bling todos os 14 estão com peso 0,3 kg e 11x2x16 cm (valor padrão, não é a medida real). O frete do site usa esses números: corrigir no Bling e no `catalogo.json` antes de confiar no frete.
+
+## 10. Categoria Espremedor Elétrico (02/12/2026)
+- 10 produtos da categoria "Espremedor Elétrico" do Bling (id 14726020), lidos pela API sem alterar nada no Bling. Mesmo formato da Garrafa: `codigo` = EAN do Bling e `bling_id`.
+- Fotos dos links do próprio Bling (800x800), convertidas para WebP 1080x1080.
+- Voltagem: o campo Voltagem do Bling está 110V nos 10, mas a descrição de alguns diz outra coisa (Juicer 1500W: 220v; Philco PEF750P: 220V; Britânia Turbo Pro: Bivolt; WAP: 127V ou 220V). O site só escreve "Voltagem: 110V" onde o campo e a descrição não se contradizem. Nos demais a descrição do Bling foi mantida como está. Pendente: Alex confirmar a voltagem real.
+- Peso e medidas: os 10 estão com o valor padrão do Bling (0,3 kg, 16x11x5 cm), longe do real (alguns pesam 1 a 3 kg). O frete do site usa esses números: corrigir no Bling e no `catalogo.json`.

@@ -14,6 +14,11 @@
       "id": "garrafa-termica",
       "nome": "Garrafa Térmica",
       "icone": "🧊"
+    },
+    {
+      "id": "espremedor-eletrico",
+      "nome": "Espremedor Elétrico",
+      "icone": "🍊"
     }
   ],
   "produtos": [
@@ -397,6 +402,253 @@
       "comprimento": 16,
       "largura": 11,
       "altura": 2
+    },
+    {
+      "id": "espremedor-de-frutas-black-decker-cj1000-100w",
+      "codigo": "7894985228558",
+      "bling_id": 16726965808,
+      "nome": "Espremedor De Frutas Black+decker Cj1000 100w",
+      "categoria": "espremedor-eletrico",
+      "preco": 1189.99,
+      "selo": "NOVO",
+      "imagens": [
+        "espremedor-de-frutas-black-decker-cj1000-100w-1.webp",
+        "espremedor-de-frutas-black-decker-cj1000-100w-2.webp",
+        "espremedor-de-frutas-black-decker-cj1000-100w-3.webp"
+      ],
+      "destaques": [
+        "Potência de 100W com sistema corta-pingos",
+        "2 cones de tamanhos diferentes para laranja, limão e tangerina",
+        "Desligamento automático para mais segurança",
+        "Voltagem: 110V (127V)"
+      ],
+      "descricao": "Espremedor de Frutas BLACK+DECKER CJ1000 100W 127V, ideal para preparar sucos de laranja, limão, tangerina e outras frutas cítricas com facilidade e sem bagunça. Tem sistema corta-pingos que evita respingos e mantém a bancada limpa, e inclui 2 cones de tamanhos diferentes para extrair bem de frutas de vários tamanhos. Compacto, prático e seguro, com desligamento automático. Material: plástico resistente.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 5
+    },
+    {
+      "id": "espremedor-de-frutas-eletrica-juicer-suco-frutas-1500w-inox",
+      "codigo": "7894985228336",
+      "bling_id": 16726938219,
+      "nome": "Espremedor de Frutas Elétrica Juicer Suco Frutas 1500w Inox",
+      "categoria": "espremedor-eletrico",
+      "preco": 899.99,
+      "selo": "NOVO",
+      "imagens": [
+        "espremedor-de-frutas-eletrica-juicer-suco-frutas-1500w-inox-1.webp",
+        "espremedor-de-frutas-eletrica-juicer-suco-frutas-1500w-inox-2.webp",
+        "espremedor-de-frutas-eletrica-juicer-suco-frutas-1500w-inox-3.webp"
+      ],
+      "destaques": [
+        "Potência de 1500W em aço inoxidável",
+        "2 modos de velocidade: 1 para frutas e 2 para legumes",
+        "Jarra de 500 ml e copo de polpa de 1 litro",
+        "Calha de alimentação grande de 6,5 cm, operação silenciosa"
+      ],
+      "descricao": "Extrator de frutas e legumes (centrífuga) de 1500W em aço inoxidável, para preparar sucos frescos em poucos minutos. A malha do filtro separa a polpa do suco para um sabor mais suave. Desmontável, com peças laváveis em lava-louças, projeto anti-goteamento e pés de borracha. Ficha do cadastro: modos de velocidade 2 (frutas e legumes), cor preto e aço inox, jarra de 500 ml, copo de polpa de 1 litro, voltagem 220v. Acompanha 1 extrator e 1 manual de instruções.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 5
+    },
+    {
+      "id": "espremedor-de-frutas-laranja-eletrico-1-2l-dupla-rotacao-wap",
+      "codigo": "7894985228770",
+      "bling_id": 16727157546,
+      "nome": "Espremedor De Frutas Laranja Elétrico 1,2l Dupla Rotação Wap",
+      "categoria": "espremedor-eletrico",
+      "preco": 149.99,
+      "selo": "NOVO",
+      "imagens": [
+        "espremedor-de-frutas-laranja-eletrico-1-2l-dupla-rotacao-wap-1.webp",
+        "espremedor-de-frutas-laranja-eletrico-1-2l-dupla-rotacao-wap-2.webp"
+      ],
+      "destaques": [
+        "Capacidade de 1,2 litro com acionamento automático ao toque da fruta",
+        "Rotação dupla (horário e anti-horário) para extrair mais suco",
+        "2 cones, peneira e adaptador para copo",
+        "Garantia de 2 anos de fábrica"
+      ],
+      "descricao": "Espremedor de Frutas Elétrico WAP WJ1200 Prosdócimo 1,2 L em inox, para sucos frescos e naturais. O motor liga ao pressionar a fruta no cone e a rotação alternada aproveita melhor a polpa. Acompanha 2 cones de tamanhos diferentes, peneira separadora de sementes e bagaço, adaptador para copo e peças removíveis e laváveis em lava-louças. Livre de BPA, pés antiderrapantes, cabo de 90 cm. Potência 40W. Dimensões (CxLxA): 19,5 x 14,5 x 26,5 cm. Voltagem do cadastro do fornecedor: 127V ou 220V.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 5
+    },
+    {
+      "id": "espremedor-de-frutas-pef750p-70w-automatico-philco",
+      "codigo": "7894985229227",
+      "bling_id": 16727171745,
+      "nome": "Espremedor De Frutas Pef750p 70w Automático Philco",
+      "categoria": "espremedor-eletrico",
+      "preco": 589.99,
+      "selo": "NOVO",
+      "imagens": [
+        "espremedor-de-frutas-pef750p-70w-automatico-philco-1.webp",
+        "espremedor-de-frutas-pef750p-70w-automatico-philco-2.webp",
+        "espremedor-de-frutas-pef750p-70w-automatico-philco-3.webp"
+      ],
+      "destaques": [
+        "Potência de 70W com acionamento automático",
+        "Serve o suco direto no copo ou na jarra",
+        "Peças destacáveis e acabamento em inox"
+      ],
+      "descricao": "Espremedor de Frutas Philco PEF750P 70W Branco 220V. Extrai suco de frutas cítricas com acionamento automático: basta pressionar a fruta para iniciar. Dá para servir o suco direto no copo ou na jarra. Inclui cone para extração ideal para laranja e limão, peças destacáveis que facilitam a limpeza e acabamento em inox. Altura 27,3 cm, largura 18,3 cm, profundidade 18,3 cm, peso 1,40 kg.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 5
+    },
+    {
+      "id": "espremedor-de-frutas-suco-express-0-75l",
+      "codigo": "7894985228008",
+      "bling_id": 16726918268,
+      "nome": "Espremedor De Frutas Suco Express 0,75l",
+      "categoria": "espremedor-eletrico",
+      "preco": 389.99,
+      "selo": "NOVO",
+      "imagens": [
+        "espremedor-de-frutas-suco-express-0-75l-1.webp",
+        "espremedor-de-frutas-suco-express-0-75l-2.webp",
+        "espremedor-de-frutas-suco-express-0-75l-3.webp",
+        "espremedor-de-frutas-suco-express-0-75l-4.webp"
+      ],
+      "destaques": [
+        "Capacidade de 0,75 litro, potência de 40W",
+        "Filtro com regulagem para suco mais ou menos filtrado",
+        "Rotação alternada e acionamento automático ao pressionar a fruta",
+        "Voltagem: 110V (127V)"
+      ],
+      "descricao": "Espremedor de Frutas Arno Suco Express 0,75 L Preto CP31, com design moderno e jarra transparente que facilita a visualização durante o uso. Potência de 40W, filtro com regulagem para escolher entre uma bebida mais ou menos filtrada e rotação alternada que extrai o suco até a última gota. O acionamento é automático: a rotação começa só quando a fruta é pressionada contra o cone.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 5
+    },
+    {
+      "id": "espremedor-de-frutas-turbo-pro-260w-automatico",
+      "codigo": "7894985228114",
+      "bling_id": 16726928692,
+      "nome": "Espremedor De Frutas Turbo Pro 260w Automático",
+      "categoria": "espremedor-eletrico",
+      "preco": 689.99,
+      "selo": "NOVO",
+      "imagens": [
+        "espremedor-de-frutas-turbo-pro-260w-automatico-1.webp",
+        "espremedor-de-frutas-turbo-pro-260w-automatico-2.webp",
+        "espremedor-de-frutas-turbo-pro-260w-automatico-3.webp"
+      ],
+      "destaques": [
+        "Potência de 260W e jarra de até 1,3 litro",
+        "2 cones: um para frutas grandes e outro para frutas menores",
+        "Acionamento por chave liga e desliga, peças destacáveis"
+      ],
+      "descricao": "Espremedor de Frutas Britânia Turbo Pro 260W Preto com Inox, Bivolt. Prepara grandes quantidades de suco com jarra de até 1,3 litro, encaixe rápido e prático e fácil de montar e limpar. Tem 2 cones para extração (laranja e limão), jarra com peneira que separa sementes e bagaço, base antiderrapante e peças destacáveis. Altura 37 cm, largura 22,2 cm, profundidade 22,2 cm, peso 2,885 kg.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 5
+    },
+    {
+      "id": "espremedor-de-frutas-vintage-ariete",
+      "codigo": "7894985229005",
+      "bling_id": 16727163871,
+      "nome": "Espremedor De Frutas Vintage Ariete",
+      "categoria": "espremedor-eletrico",
+      "preco": 1789.99,
+      "selo": "NOVO",
+      "imagens": [
+        "espremedor-de-frutas-vintage-ariete-1.webp",
+        "espremedor-de-frutas-vintage-ariete-2.webp",
+        "espremedor-de-frutas-vintage-ariete-3.webp"
+      ],
+      "destaques": [
+        "Espremedor manual de alavanca em aço inox",
+        "Alavanca de pressão que facilita o preparo",
+        "Design vintage da Ariete"
+      ],
+      "descricao": "Espremedor de Frutas Vintage Ariete, utensílio para esmagar e extrair a polpa da sua fruta cítrica preferida. Produzido em aço inox, que não enferruja e dá mais durabilidade, com alavanca de pressão que facilita o preparo. Material: plástico e aço inox. Altura 29 cm, largura 17,5 cm, comprimento 24,5 cm, peso 2,1 kg. Lavagem à mão. Acompanha 1 espremedor.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 5
+    },
+    {
+      "id": "espremedor-de-frutas-viva-metal-philips-walita",
+      "codigo": "7894985228442",
+      "bling_id": 16726952006,
+      "nome": "Espremedor de Frutas Viva Metal Philips Walita",
+      "categoria": "espremedor-eletrico",
+      "preco": 989.99,
+      "selo": "NOVO",
+      "imagens": [
+        "espremedor-de-frutas-viva-metal-philips-walita-1.webp",
+        "espremedor-de-frutas-viva-metal-philips-walita-2.webp",
+        "espremedor-de-frutas-viva-metal-philips-walita-3.webp"
+      ],
+      "destaques": [
+        "Centrífuga de 500W em inox, extrai até 1,5 L de suco",
+        "Coletor de polpa transparente e bico anti-gotejamento",
+        "Peças removíveis, lavam na máquina; limpeza QuickClean em 1 minuto",
+        "Voltagem: 110V (127V)"
+      ],
+      "descricao": "Centrífuga Juicer Philips Walita Viva 500W Inox, para sucos frescos e nutritivos de frutas, verduras e legumes em minutos. Capacidade de 1,5 L, coletor de polpa transparente que facilita a remoção, bico anti-gotejamento que mantém a bancada limpa e peças removíveis que podem ir na máquina de lavar louças. Tecnologia QuickClean para limpeza fácil e rápida. Design compacto e elegante.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 5
+    },
+    {
+      "id": "espremedor-eletrico-200w-preto-coibeu",
+      "codigo": "7894985228992",
+      "bling_id": 16727159481,
+      "nome": "Espremedor Elétrico 200W Preto Coibeu",
+      "categoria": "espremedor-eletrico",
+      "preco": 989.99,
+      "selo": "NOVO",
+      "imagens": [
+        "espremedor-eletrico-200w-preto-coibeu-1.webp",
+        "espremedor-eletrico-200w-preto-coibeu-2.webp",
+        "espremedor-eletrico-200w-preto-coibeu-3.webp"
+      ],
+      "destaques": [
+        "Potência de 200W, baixo ruído, dupla rotação",
+        "Motor blindado com proteção térmica",
+        "Acompanha copo com peneira",
+        "Voltagem: 110V"
+      ],
+      "descricao": "Máquina de suco / espremedor de frutas Coibeu 200W Preto, 110V, profissional. Extrator de sucos para quem busca praticidade: baixo ruído, super seguro, durável e resistente, com motor blindado com proteção térmica, dupla rotação, tampa de proteção, guarda-fio e copo com peneira. Altura 40 cm, largura 11,5 cm, profundidade 11,5 cm.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 5
+    },
+    {
+      "id": "espremedor-eletrico-cuisinart-pulp-control-para-sucos-fresco",
+      "codigo": "7894985228664",
+      "bling_id": 16727126464,
+      "nome": "Espremedor Elétrico Cuisinart Pulp Control para Sucos Fresco",
+      "categoria": "espremedor-eletrico",
+      "preco": 789.99,
+      "selo": "NOVO",
+      "imagens": [
+        "espremedor-eletrico-cuisinart-pulp-control-para-sucos-fresco-1.webp",
+        "espremedor-eletrico-cuisinart-pulp-control-para-sucos-fresco-2.webp",
+        "espremedor-eletrico-cuisinart-pulp-control-para-sucos-fresco-3.webp"
+      ],
+      "destaques": [
+        "Controle de polpa ajustável: baixo, médio e alto",
+        "Cone universal com inversão automática e função Final-Spin",
+        "Bico Snap-Up extra longo, evita gotejamento",
+        "Voltagem: 110V"
+      ],
+      "descricao": "Espremedor Elétrico Cuisinart Pulp Control (modelo CCJ-500BR) para sucos frescos. Alargador ajustável com 3 configurações de controle de polpa, cone universal com inversão automática e recurso Final-Spin, que extrai mais suco da polpa. O bico Snap-Up extra longo acomoda mais copos e evita gotejamento, e o cone atende de pequenos limões a grandes toranjas. A capa ativa o Final-Spin e protege contra poeira. Aço inoxidável escovado, armazenamento do cabo e livre de BPA. Dimensões: 27 x 16 x 15 cm. Fonte: 110V.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 5
     }
   ]
 }
