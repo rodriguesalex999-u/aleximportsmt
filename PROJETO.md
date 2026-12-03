@@ -110,20 +110,4 @@ Categorias atuais: **Junta Motor** (`junta-motor`) e **Relógio Masculino** (`re
 - Por que o cofre: o Bling troca o refresh_token a cada renovação (o antigo morre). O código guarda o par novo em `bling/tokens.json` no Blob privado
   (grátis, já na conta da Vercel, sem conta nova). Sem seed: na primeira renovação ele parte do refresh_token das variáveis. Alternativa: Redis REST (`KV_REST_API_URL`/`KV_REST_API_TOKEN`).
 - Testes: `npm run teste-bling` (sem rede) e `node scripts/bling_pedido_teste.js --confirmo` (cria um pedido de R$ 1,00 real; o app NÃO tem escopo para apagar pedido, então cancelar à mão no Bling).
-
-## 9. Categoria Garrafa Térmica (02/12/2026)
-- 14 produtos da categoria "Garrafa Termica" do Bling (id 14537195), lidos pela API. Cada produto do `catalogo.json` tem o campo `codigo` = código do Bling (EAN). O servidor repassa o `codigo` ao pedido do Bling, então o item entra ligado ao produto cadastrado.
-- Nome, preço, descrição, peso e medidas vieram do Bling; fotos vieram dos links do próprio Bling, tratadas para WebP 1080x1080 (sem IA de super-resolução; as originais são 800x800).
-- Atenção: no Bling todos os 14 estão com peso 0,3 kg e 11x2x16 cm (valor padrão, não é a medida real). O frete do site usa esses números: corrigir no Bling e no `catalogo.json` antes de confiar no frete.
-
-## 10. Categoria Espremedor Elétrico (02/12/2026)
-- 10 produtos da categoria "Espremedor Elétrico" do Bling (id 14726020), lidos pela API sem alterar nada no Bling. Mesmo formato da Garrafa: `codigo` = EAN do Bling e `bling_id`.
-- Fotos dos links do próprio Bling (800x800), convertidas para WebP 1080x1080.
-- Voltagem: o campo Voltagem do Bling está 110V nos 10, mas a descrição de alguns diz outra coisa (Juicer 1500W: 220v; Philco PEF750P: 220V; Britânia Turbo Pro: Bivolt; WAP: 127V ou 220V). O site só escreve "Voltagem: 110V" onde o campo e a descrição não se contradizem. Nos demais a descrição do Bling foi mantida como está. Pendente: Alex confirmar a voltagem real.
-- Peso e medidas: os 10 estão com o valor padrão do Bling (0,3 kg, 16x11x5 cm), longe do real (alguns pesam 1 a 3 kg). O frete do site usa esses números: corrigir no Bling e no `catalogo.json`.
-
-## 11. Categoria Aliança banhadas (02/12/2026)
-- 16 produtos da categoria "Aliança banhadas" do Bling (id 14918476), lidos pela API sem alterar nada no Bling. Mesmo formato das anteriores: `codigo` = EAN do Bling e `bling_id`. Preço e estoque 10 conferidos no Bling.
-- Descrição = descrição curta do Bling (igual à complementar), sem as tags `<p>`. Nada de medida, quilate ou garantia inventados.
-- Fotos: links do R2 do Bling (1000x1000), convertidas para WebP 1080x1080 e servidas pela Vercel.
-- Peso e medidas: no Bling os 16 estão com peso 0 e medidas 0. O dono autorizou usar o padrão 0,3 kg e 11 x 2 x 16 cm (valor padrão, não é a medida real). O frete do site usa esses números: corrigir no Bling e no `catalogo.json`.
+- Token do Bling reparado em 02/12/2026: par novo de access/refresh nas variáveis da Vercel, `bling/tokens.json` semeado no Blob privado e `BLOB_READ_WRITE_TOKEN` criada no projeto (o cofre só funciona com ela). Se o pedido voltar com `registrado:false`, ver o log `BLING FALHOU` na Vercel e refazer a autorização do app no Bling.
