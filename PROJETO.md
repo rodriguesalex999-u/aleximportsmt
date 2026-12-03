@@ -121,3 +121,9 @@ Categorias atuais: **Junta Motor** (`junta-motor`) e **Relógio Masculino** (`re
 - Fotos dos links do próprio Bling (800x800), convertidas para WebP 1080x1080.
 - Voltagem: o campo Voltagem do Bling está 110V nos 10, mas a descrição de alguns diz outra coisa (Juicer 1500W: 220v; Philco PEF750P: 220V; Britânia Turbo Pro: Bivolt; WAP: 127V ou 220V). O site só escreve "Voltagem: 110V" onde o campo e a descrição não se contradizem. Nos demais a descrição do Bling foi mantida como está. Pendente: Alex confirmar a voltagem real.
 - Peso e medidas: os 10 estão com o valor padrão do Bling (0,3 kg, 16x11x5 cm), longe do real (alguns pesam 1 a 3 kg). O frete do site usa esses números: corrigir no Bling e no `catalogo.json`.
+
+## 11. Categoria Aliança banhadas (02/12/2026)
+- 16 produtos da categoria "Aliança banhadas" do Bling (id 14918476), lidos pela API sem alterar nada no Bling. Mesmo formato das anteriores: `codigo` = EAN do Bling e `bling_id`. Preço e estoque 10 conferidos no Bling.
+- Descrição = descrição curta do Bling (igual à complementar), sem as tags `<p>`. Nada de medida, quilate ou garantia inventados.
+- Fotos: links do R2 do Bling (1000x1000), convertidas para WebP 1080x1080 e servidas pela Vercel.
+- Peso e medidas: no Bling os 16 estão com peso 0 e medidas 0. O dono autorizou usar o padrão 0,3 kg e 11 x 2 x 16 cm (valor padrão, não é a medida real). O frete do site usa esses números: corrigir no Bling e no `catalogo.json`.

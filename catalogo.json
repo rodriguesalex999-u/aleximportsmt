@@ -19,6 +19,11 @@
       "id": "espremedor-eletrico",
       "nome": "Espremedor Elétrico",
       "icone": "🍊"
+    },
+    {
+      "id": "alianca-banhadas",
+      "nome": "Aliança banhadas",
+      "icone": "💍"
     }
   ],
   "produtos": [
@@ -649,6 +654,358 @@
       "comprimento": 16,
       "largura": 11,
       "altura": 5
+    },
+    {
+      "id": "par-de-alianca-com-anel-solitario-quadrado-8mm-banhado-a-ouro-18k",
+      "codigo": "7890115619906",
+      "bling_id": 16744640212,
+      "nome": "Par de Aliança com Anel Solitário Quadrado 8mm - Banhado a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 399.99,
+      "selo": "NOVO",
+      "imagens": [
+        "par-de-alianca-com-anel-solitario-quadrado-8mm-banhado-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Par de alianças quadradas de 8mm com anel solitário",
+        "Banhado a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Par de alianças quadradas 8mm com anel solitário, banhadas a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "alianca-chanfrada-grossa-8mm-banhada-a-ouro-18k",
+      "codigo": "7890115630208",
+      "bling_id": 16744661166,
+      "nome": "Aliança Chanfrada Grossa 8mm - Banhada a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 299.99,
+      "selo": "NOVO",
+      "imagens": [
+        "alianca-chanfrada-grossa-8mm-banhada-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Aliança chanfrada grossa de 8mm",
+        "Banhada a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Aliança chanfrada grossa 8mm, banhada a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "alianca-friso-central-4mm-banhada-a-ouro-18k",
+      "codigo": "7890115681101",
+      "bling_id": 16744662294,
+      "nome": "Aliança Friso Central 4mm - Banhada a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 299.99,
+      "selo": "NOVO",
+      "imagens": [
+        "alianca-friso-central-4mm-banhada-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Aliança com friso central de 4mm",
+        "Banhada a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Aliança com friso central 4mm, banhada a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "alianca-importada-personalizada-pneu-8mm-banhadas-a-ouro-18k",
+      "codigo": "7890115607309",
+      "bling_id": 16744662502,
+      "nome": "Aliança Importada Personalizada Pneu 8mm - Banhadas a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 589.99,
+      "selo": "NOVO",
+      "imagens": [
+        "alianca-importada-personalizada-pneu-8mm-banhadas-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Aliança importada personalizada modelo Pneu de 8mm",
+        "Banhada a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Aliança importada personalizada modelo pneu 8mm, banhada a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "alianca-escovada-chanfrada-8mm-banhadas-a-ouro-18k",
+      "codigo": "7890115647800",
+      "bling_id": 16744662619,
+      "nome": "Aliança Escovada Chanfrada 8mm - Banhadas a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 299.99,
+      "selo": "NOVO",
+      "imagens": [
+        "alianca-escovada-chanfrada-8mm-banhadas-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Aliança escovada chanfrada de 8mm",
+        "Banhada a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Aliança escovada chanfrada 8mm, banhada a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "alianca-anel-solitario-modelo-classica-6mm-banhado-a-ouro-18k",
+      "codigo": "7890115697805",
+      "bling_id": 16744663171,
+      "nome": "Aliança + Anel Solitário Modelo Clássica 6mm - Banhado a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 399.99,
+      "selo": "NOVO",
+      "imagens": [
+        "alianca-anel-solitario-modelo-classica-6mm-banhado-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Aliança com anel solitário, modelo Clássica de 6mm",
+        "Banhado a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Aliança clássica 6mm com anel solitário, banhada a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "quadrada-ultra-grossa-8mm-banhadas-a-ouro",
+      "codigo": "7890115676602",
+      "bling_id": 16744666692,
+      "nome": "Quadrada Ultra Grossa 8mm - Banhadas a Ouro",
+      "categoria": "alianca-banhadas",
+      "preco": 299.99,
+      "selo": "NOVO",
+      "imagens": [
+        "quadrada-ultra-grossa-8mm-banhadas-a-ouro-1.webp"
+      ],
+      "destaques": [
+        "Aliança quadrada ultra grossa de 8mm",
+        "Banhada a ouro",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Aliança quadrada ultra grossa 8mm, banhada a ouro. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "alianca-chanfrada-6mm-banhado-a-ouro-18k",
+      "codigo": "7890115667600",
+      "bling_id": 16744667637,
+      "nome": "Aliança Chanfrada 6mm - Banhado a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 299.99,
+      "selo": "NOVO",
+      "imagens": [
+        "alianca-chanfrada-6mm-banhado-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Aliança chanfrada de 6mm",
+        "Banhada a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Aliança chanfrada 6mm, banhada a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "par-de-aliancas-friso-x-com-anel-solitario-banhada-a-ouro",
+      "codigo": "7890115650107",
+      "bling_id": 16744667793,
+      "nome": "Par de Alianças Friso X com Anel Solitário - Banhada a Ouro",
+      "categoria": "alianca-banhadas",
+      "preco": 399.99,
+      "selo": "NOVO",
+      "imagens": [
+        "par-de-aliancas-friso-x-com-anel-solitario-banhada-a-ouro-1.webp"
+      ],
+      "destaques": [
+        "Par de alianças modelo Friso X com anel solitário",
+        "Banhada a ouro",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Par de alianças com friso X e anel solitário, banhada a ouro. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "par-alianca-quadrada-6mm-banhado-a-ouro-18k",
+      "codigo": "7890115653009",
+      "bling_id": 16744668116,
+      "nome": "Par Aliança Quadrada 6mm - Banhado a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 299.99,
+      "selo": "NOVO",
+      "imagens": [
+        "par-alianca-quadrada-6mm-banhado-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Par de alianças quadradas de 6mm",
+        "Banhado a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Par de alianças quadradas 6mm, banhadas a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "alianca-coracao-vazado-4mm-batimento-banhadas-a-ouro-18k",
+      "codigo": "7890115648104",
+      "bling_id": 16744668273,
+      "nome": "Aliança Coração Vazado 4mm Batimento - Banhadas a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 299.99,
+      "selo": "NOVO",
+      "imagens": [
+        "alianca-coracao-vazado-4mm-batimento-banhadas-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Aliança com coração vazado de 4mm, modelo Batimento",
+        "Banhada a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Aliança com coração vazado 4mm batimento, banhada a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "par-de-alianca-classica-4mm-banhadas-a-ouro",
+      "codigo": "7890115674103",
+      "bling_id": 16744668503,
+      "nome": "Par de Aliança Clássica 4mm - Banhadas a Ouro",
+      "categoria": "alianca-banhadas",
+      "preco": 299.99,
+      "selo": "NOVO",
+      "imagens": [
+        "par-de-alianca-classica-4mm-banhadas-a-ouro-1.webp"
+      ],
+      "destaques": [
+        "Par de alianças clássicas de 4mm",
+        "Banhadas a ouro",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Par de alianças clássicas 4mm, banhadas a ouro. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "kit-alianca-chanfrada-com-anel-solitario-banhado-a-ouro-18k",
+      "codigo": "7890115656307",
+      "bling_id": 16744668684,
+      "nome": "Kit Aliança Chanfrada com Anel Solitário - Banhado a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 399.99,
+      "selo": "NOVO",
+      "imagens": [
+        "kit-alianca-chanfrada-com-anel-solitario-banhado-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Kit de alianças chanfradas com anel solitário",
+        "Banhado a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Kit aliança chanfrada com anel solitário, banhado a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "alianca-friso-lateral-6mm-banhado-a-ouro-18k",
+      "codigo": "7890115673106",
+      "bling_id": 16744668857,
+      "nome": "Aliança Friso Lateral 6mm - Banhado a Ouro 18k",
+      "categoria": "alianca-banhadas",
+      "preco": 299.99,
+      "selo": "NOVO",
+      "imagens": [
+        "alianca-friso-lateral-6mm-banhado-a-ouro-18k-1.webp"
+      ],
+      "destaques": [
+        "Aliança com friso lateral de 6mm",
+        "Banhada a ouro 18k",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Aliança com friso lateral 6mm, banhada a ouro 18k. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "anel-solitario-feminino-monaco-banhado-a-ouro",
+      "codigo": "7890115697409",
+      "bling_id": 16744669027,
+      "nome": "Anel Solitário Feminino Monaco Banhado a Ouro",
+      "categoria": "alianca-banhadas",
+      "preco": 99.99,
+      "selo": "NOVO",
+      "imagens": [
+        "anel-solitario-feminino-monaco-banhado-a-ouro-1.webp"
+      ],
+      "destaques": [
+        "Anel solitário feminino modelo Monaco",
+        "Banhado a ouro",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Anel solitário feminino modelo Monaco, banhado a ouro. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
+    },
+    {
+      "id": "par-de-aparadores-banhado-a-ouro-nao-acompanha-alianca",
+      "codigo": "7890115657809",
+      "bling_id": 16744669184,
+      "nome": "Par de Aparadores Banhado a Ouro - Não Acompanha Aliança",
+      "categoria": "alianca-banhadas",
+      "preco": 99.99,
+      "selo": "NOVO",
+      "imagens": [
+        "par-de-aparadores-banhado-a-ouro-nao-acompanha-alianca-1.webp"
+      ],
+      "destaques": [
+        "Par de aparadores banhado a ouro",
+        "Não acompanha aliança",
+        "Para casamento e noivado"
+      ],
+      "descricao": "Alianças para você que procura casamento e noivado. Par de aparadores banhado a ouro. Não acompanha aliança. Alianças lindas e maravilhosas que vão compor a sua beleza. É da sua união.",
+      "peso": 0.3,
+      "comprimento": 16,
+      "largura": 11,
+      "altura": 2
     }
   ]
 }
