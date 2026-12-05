@@ -127,6 +127,7 @@ git push origin main
 | Integração | Repositório GitHub conectado (deploy automático a cada push em `main`) |
 | Domínio no projeto | `aleximportsmt.com.br` (Settings → Domains) |
 | Plano | Hobby (gratuito) — custo do domínio é o único |
+| Agendamento (Cron Jobs) | `/api/bling-manter` todo dia 11h UTC (07h Cuiabá): mantém vivo o token do Bling (ver `PROJETO.md` seção 8). Definido em `vercel.json` → `crons` |
 
 **Fluxo de publicação (deploy automático):**
 
@@ -267,6 +268,7 @@ npx serve .          # http://localhost:3000
 | 28/10/2026 | Site HTML criado | `index.html` elegante (Playfair + Inter, tema escuro dourado, Fale Conosco + WhatsApp 65 9294-2810) |
 | 01/11/2026 | Site vira loja multiprodutos | Novo `index.html` (estilo AliExpress, azul-marinho/laranja), `vercel.json` com links `/c/` e `/p/`, pastas `imagens/` e `videos/`, `PROJETO.md`. Workspace local passa a ser `G:\Meu Drive\GERAL\SITE ALEX IMPORTS MT` |
 | 01/11/2026 | Cloudflare R2 | Bucket `alex-imports-mt` criado para fotos e vídeos; link público ainda pendente |
+| 05/12/2026 | Vercel Cron Jobs | Novo agendamento diário `/api/bling-manter` renova o token do Bling mesmo sem pedidos (o refresh_token do Bling morre em 30 dias sem renovar) |
 
 ---
 

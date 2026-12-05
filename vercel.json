@@ -1,5 +1,6 @@
 {
   "functions": { "api/pedido.js": { "maxDuration": 30 } },
+  "crons": [{ "path": "/api/bling-manter", "schedule": "0 11 * * *" }],
   "rewrites": [
     { "source": "/c/:slug", "destination": "/" },
     { "source": "/p/:slug", "destination": "/" }

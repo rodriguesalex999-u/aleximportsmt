@@ -99,6 +99,27 @@ const resp = (status, obj) => ({ ok: status < 400, status, text: async () => JSO
   t('cofre Blob: pedido registrado', r.ok && r.bling_id === 3000, r);
   t('cofre Blob: refresh novo gravado e trava solta', JSON.parse(guardado).refresh === 'rb2' && regravou === 1 && trava === false);
 
+  // 3c) rotina diária /api/bling-manter: só o agendamento chama; renova o token vencido e grava no cofre, sem devolver token
+  { const manter = require('../api/bling-manter.js');
+    const chamarRota = async headers => { const out = { headers: {} }; await manter({ headers }, { status: s => { out.status = s; }, setHeader: (k, v) => { out.headers[k] = v; }, end: b => { out.body = JSON.parse(b); } }); return out; };
+    bling._zerarMemoria();
+    guardado = JSON.stringify({ access: 'bn', refresh: 'rb2', expira_em: Date.now() - 1000 }); regravou = 0; let renovou = 0;
+    bling._injetarCofre({ ler: async () => guardado, gravar: async v => { guardado = v; regravou++; }, travar: async () => { if (trava) return false; trava = true; return true; }, soltar: async () => { trava = false; } });
+    global.fetch = async (url, opt = {}) => { if (url.endsWith('/oauth/token')) { renovou++; return resp(200, { access_token: 'cn', refresh_token: 'rb3', expires_in: 21600 }); } return resp(404, {}); };
+    let o = await chamarRota({ 'user-agent': 'curl/8' });
+    t('rotina diária: recusa quem não é o agendamento', o.status === 401 && renovou === 0);
+    o = await chamarRota({ 'user-agent': 'vercel-cron/1.0' });
+    t('rotina diária: renova o token vencido e grava o refresh novo', o.status === 200 && o.body.ok && renovou === 1 && JSON.parse(guardado).refresh === 'rb3' && regravou === 1 && trava === false, o);
+    t('rotina diária: resposta não traz token', !JSON.stringify(o.body).includes('cn') && !JSON.stringify(o.body).includes('rb3'));
+    o = await chamarRota({ 'user-agent': 'vercel-cron/1.0' });
+    t('rotina diária: token ainda válido, não renova de novo', o.status === 200 && renovou === 1);
+    process.env.CRON_SECRET = 'seg';
+    o = await chamarRota({ 'user-agent': 'vercel-cron/1.0' });
+    t('rotina diária: com CRON_SECRET exige o segredo', o.status === 401);
+    o = await chamarRota({ authorization: 'Bearer seg' });
+    t('rotina diária: com o segredo certo passa', o.status === 200);
+    delete process.env.CRON_SECRET; }
+
   // 4) falha do Bling não derruba
   global.fetch = async (url) => url === 'https://kv.teste' ? resp(200, { result: cofre.get('bling:tokens') }) : resp(500, { error: { type: 'x', description: 'boom' } });
   r = await bling.registrarPedidoNoBling(pedidoExemplo);

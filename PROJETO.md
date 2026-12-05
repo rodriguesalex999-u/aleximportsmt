@@ -111,3 +111,8 @@ Categorias atuais: **Junta Motor** (`junta-motor`) e **Relógio Masculino** (`re
   (grátis, já na conta da Vercel, sem conta nova). Sem seed: na primeira renovação ele parte do refresh_token das variáveis. Alternativa: Redis REST (`KV_REST_API_URL`/`KV_REST_API_TOKEN`).
 - Testes: `npm run teste-bling` (sem rede) e `node scripts/bling_pedido_teste.js --confirmo` (cria um pedido de R$ 1,00 real; o app NÃO tem escopo para apagar pedido, então cancelar à mão no Bling).
 - Token do Bling reparado em 02/12/2026: par novo de access/refresh nas variáveis da Vercel, `bling/tokens.json` semeado no Blob privado e `BLOB_READ_WRITE_TOKEN` criada no projeto (o cofre só funciona com ela). Se o pedido voltar com `registrado:false`, ver o log `BLING FALHOU` na Vercel e refazer a autorização do app no Bling.
+- **Renovação diária do token (05/12/2026):** o Bling (suporte, 03/12/2026) diz que o refresh_token dura 30 dias e cada renovação mata o anterior.
+  Antes o token só era renovado quando entrava pedido; 30 dias sem pedido e a ligação morria. Agora o agendamento da Vercel (`vercel.json` → `crons`)
+  chama `api/bling-manter.js` todo dia às 11h UTC (07h Cuiabá; no plano grátis pode cair a qualquer minuto dessa hora). Ele usa a mesma renovação dos pedidos
+  (cofre + trava) e só renova se o access_token venceu. Só o agendamento pode chamar (`CRON_SECRET` se existir na Vercel; senão o agente `vercel-cron`).
+  Conferir: Vercel → projeto → Settings → Cron Jobs (execuções e log `BLING MANTER`). Regra geral de todos os apps do Bling: `CREDENCIAIS-SEGURAS\BLING-TOKEN-REGRA-DE-RENOVACAO.md`.

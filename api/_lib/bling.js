@@ -232,4 +232,4 @@ async function registrarPedidoNoBling(p) {
 }
 
 module.exports = { registrarPedidoNoBling, // gerar-nfe de propósito NÃO existe aqui
-  montarPedido, chamar, tokensAtuais, renovar, hojeCuiaba, _zerarMemoria: () => { memoria = null; cofreInjetado = null; }, _injetarCofre: c => { cofreInjetado = c; } };
+  montarPedido, chamar, tokensAtuais, tokenValido, renovar, hojeCuiaba, _zerarMemoria: () => { memoria = null; cofreInjetado = null; }, _injetarCofre: c => { cofreInjetado = c; } };
